@@ -1,7 +1,7 @@
 ---
 ---
 
-$base-font-family: 'Papyrus', sans-serif;
+$base-font-family: 'Megatron', sans-serif;
 $body-font-family: 'Roboto', sans-serif;
 $code-font-family: "Source Code Pro", monospace;
 
@@ -25,5 +25,63 @@ $pinterest-color: #bd081c;
 $medium-color: #00AB6C;
 $codepen-color: black;
 $rss-color: #ff6600;
+
+@font-face {
+  font-family: 'Megatron';
+  src: url('../fonts/Megatron.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Megatron';
+  src: url('../fonts/Megatron Italic.otf') format('opentype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Megatron';
+  src: url('../fonts/Megatron Condensed.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Megatron';
+  src: url('../fonts/Megatron Condensed Italic.otf') format('opentype');
+  font-weight: 300;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Megatron';
+  src: url('../fonts/Megatron Hollow.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Megatron';
+  src: url('../fonts/Megatron Hollow Italic.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'Megatron';
+  src: url('../fonts/Megatron Hollow Condensed.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Megatron';
+  src: url('../fonts/Megatron Hollow Condensed Italic.otf') format('opentype');
+  font-weight: 300;
+  font-style: italic;
+}
+
+$custom-font-family: 'Megatron', sans-serif;
 
 @import "-sections-dir";
